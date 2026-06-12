@@ -1,0 +1,10 @@
+{
+  "name": "GrowthPilot AI",
+  "description": "Premium full-service AI-powered digital growth agency helping businesses scale with websites, apps, SEO, digital marketing, and automated workflows.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
