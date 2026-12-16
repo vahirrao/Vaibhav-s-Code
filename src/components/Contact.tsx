@@ -83,7 +83,7 @@ export function Contact() {
                 <div>
                   <span className="block text-xs font-mono font-bold text-white/40 uppercase">HQ address:</span>
                   <p className="text-xs sm:text-sm text-white/80 font-sans leading-relaxed mt-1">
-                    📍 **GrowthPilot AI Towers**, Suite 420, Viman Nagar, Pune, Maharashtra 411014, India
+                    GrowthPilot AI Towers, Hinjewadi Phase 3, Pune, Maharashtra 411057, India
                   </p>
                 </div>
               </div>
@@ -95,7 +95,7 @@ export function Contact() {
                 <div>
                   <span className="block text-xs font-mono font-bold text-white/40 uppercase">E-Mail Address:</span>
                   <p className="text-xs sm:text-sm text-white/80 font-mono mt-1 select-all">
-                    growth@growthpilot.ai
+                    ahirrao.vaibhav@gmail.com
                   </p>
                 </div>
               </div>
@@ -107,7 +107,7 @@ export function Contact() {
                 <div>
                   <span className="block text-xs font-mono font-bold text-white/40 uppercase">Phone & WhatsApp:</span>
                   <p className="text-xs sm:text-sm text-white/80 font-mono mt-1">
-                    +91 20 499 9499 // +91 98230 49920
+                    +91 9503255226
                   </p>
                 </div>
               </div>
@@ -132,13 +132,13 @@ export function Contact() {
               {/* Sleek vector blueprint mockup representing map circles */}
               <div className="absolute inset-0 opacity-20 font-mono text-[9px] text-white p-2 flex flex-wrap gap-2 pointer-events-none">
                 {Array.from({ length: 120 }).map((_, i) => (
-                  <span key={i} className="border border-white/10 p-0.5 rounded">VIMAN_NAGER_BLDG_420</span>
+                  <span key={i} className="border border-white/10 p-0.5 rounded">HINJEWADI_PHASE_3_TOWERS</span>
                 ))}
               </div>
 
               <div className="relative z-20 h-full flex flex-col justify-end p-2 bg-gradient-to-t from-brand-dark/90 to-transparent">
                 <span className="text-[10px] uppercase font-mono tracking-widest text-brand-accent font-bold">VIRTUAL SECTOR GATES OUTLINE</span>
-                <span className="text-xs font-bold text-white block mt-0.5">Pune Tech Corridor GPS: 18.5679° N, 73.9143° E</span>
+                <span className="text-xs font-bold text-white block mt-0.5">Pune Tech Corridor GPS: 18.5913° N, 73.7389° E</span>
               </div>
             </div>
 
@@ -191,7 +191,7 @@ export function Contact() {
                         required
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
-                        placeholder="e.g. +91 98230 49920"
+                        placeholder="e.g. +91 9503255226"
                         className="w-full bg-white/5 border border-white/10 focus:border-brand-accent focus:bg-white/10 rounded-xl px-4 py-3 text-white text-sm outline-none transition"
                       />
                     </div>
@@ -228,7 +228,7 @@ export function Contact() {
                   </div>
                   <h4 className="text-lg font-bold text-white font-display">Inward Envelope Dispatched</h4>
                   <p className="text-xs text-white/60 font-sans max-w-sm mx-auto leading-relaxed">
-                    We have recorded your direct support message. Our Viman Nagar communications team will respond via email in under 2 working hours.
+                    We have recorded your direct support message. Our Hinjewadi Phase 3 communications team will respond via email in under 2 working hours.
                   </p>
                   <button
                     onClick={() => setSuccess(false)}

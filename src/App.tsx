@@ -154,10 +154,10 @@ export default function App() {
                 <li><button onClick={() => scrollToId("contact")} className="hover:text-white cursor-pointer transition">Office GPS Route</button></li>
                 <li><button onClick={() => setIsAdminOpen(true)} className="hover:text-white cursor-pointer transition font-mono text-[10px] text-brand-accent">💻 Database Dashboard</button></li>
                 <li className="text-[10px] text-white/40 block leading-tight pt-2">
-                  📞 +91 20 499 9499
+                  📞 +91 9503255226
                 </li>
                 <li className="text-[10px] text-white/40 block leading-tight">
-                  ✉️ growth@growthpilot.ai
+                  ✉️ ahirrao.vaibhav@gmail.com
                 </li>
               </ul>
             </div>
@@ -181,7 +181,7 @@ export default function App() {
         
         {/* WhatsApp Chat floater */}
         <a
-          href="https://wa.me/919823049920"
+          href="https://wa.me/919503255226"
           target="_blank"
           rel="noopener noreferrer"
           className="w-11 h-11 bg-green-500 hover:bg-green-600 text-white rounded-full flex items-center justify-center shadow-lg transition duration-200 cursor-pointer"
@@ -192,9 +192,9 @@ export default function App() {
 
         {/* Support Phone Floater */}
         <a
-          href="tel:+91204999499"
+          href="tel:+919503255226"
           className="w-11 h-11 bg-slate-900 border border-white/10 hover:bg-slate-800 text-white rounded-full flex items-center justify-center shadow-lg transition duration-200 cursor-pointer"
-          title="Call Principal Office in Viman Nagar"
+          title="Call Principal Office in Hinjewadi Phase 3"
         >
           <Phone className="w-4.5 h-4.5 text-brand-accent" />
         </a>
