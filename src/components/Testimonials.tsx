@@ -17,6 +17,15 @@ export function Testimonials() {
 
   const list: Testimonial[] = [
     {
+      quote: "We are so glad to have business with GrowthPilot, they helped us save a lot by implementing digital tracking for our Trolies.",
+      name: "Operations & Supply Chain",
+      role: "Enterprise Partner",
+      company: "Mahindra and Mahindra",
+      stars: 5,
+      metric: "Digital Trolley Tracking",
+      initials: "MM"
+    },
+    {
       quote: "Our organic search indexing exploded. Before partnering with GrowthPilot AI, we ranked page 3 for local dental searches. In under 90 days, we hold 3 primary slots inside Pune maps.",
       name: "Dr. Vinay Joshi",
       role: "Lead Orthodontist",
